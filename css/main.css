@@ -5,13 +5,14 @@
 }
 body {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     grid-template-areas:
     "header header header header"
     "main main main aside"
     "footer footer footer footer";
     padding: 100px 300px;
     gap: 10px;
+    background-color: #a85760;
 }
 /* --- SITE HEADER --- */
 header {
@@ -20,6 +21,8 @@ header {
 .banner {
     grid-area: banner;
     margin-bottom: 10px;
+    border: 5px solid #ffe1e4;
+    display: flex;
 }
 .banner img {
     max-width: 100%;
@@ -27,8 +30,9 @@ header {
 nav {
     grid-area: nav;
     height: 30px;
-    background-color: blue;
+    background-color: #d06c78;
     padding-top: 10px;
+    border: 5px solid #ffe1e4;
 }
 nav menu {
     list-style: none;
@@ -46,7 +50,8 @@ nav menu li a {
 main {
     grid-area: main;
     padding: 15px 25px;
-    background-color: red;
+    background-color: #ff7585;
+    border: 5px solid #ffe1e4;
 }
 
 /* --- Aside --- */
@@ -57,8 +62,9 @@ aside {
     gap: 10px;
 }
 .box {
-    background-color: blue;
+    background-color: #d06c78;
     padding: 15px 25px;
+    border: 5px solid #ffe1e4;
 }
 aside ul {
     list-style: none;
@@ -71,6 +77,7 @@ aside ul li a {
 /* --- Footer --- */
 footer {
     grid-area: footer;
-    background-color: red;
+    background-color: #d06c78;
     padding: 15px 25px;
+    border: 5px solid #ffe1e4;
 }
