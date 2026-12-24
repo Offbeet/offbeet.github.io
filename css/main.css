@@ -17,15 +17,20 @@ body {
 /* --- SITE HEADER --- */
 header {
     grid-area: header;
+    height: auto;
 }
 .banner {
     grid-area: banner;
     margin-bottom: 10px;
     border: 5px solid #ffe1e4;
     display: flex;
+    height: 309px;
+    background-color: #d06c78;
+    justify-content: center;
 }
 .banner img {
     max-width: 100%;
+    object-fit: contain;
 }
 nav {
     grid-area: nav;
