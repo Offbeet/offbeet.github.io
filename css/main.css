@@ -1,51 +1,76 @@
-.banner {
-    margin: 100px 300px auto 300px;
+/* --- OVERALL STUFF --- */
+* {
+    margin: 0;
+    padding: 0;
 }
-
-.nav-bar {
-    margin: 10px 300px auto 300px;
-    display: flex;
+body {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+    "header header header header"
+    "main main main aside"
+    "footer footer footer footer";
+    padding: 100px 300px;
+    gap: 10px;
+}
+/* --- SITE HEADER --- */
+header {
+    grid-area: header;
+}
+.banner {
+    grid-area: banner;
+    margin-bottom: 10px;
+}
+.banner img {
+    max-width: 100%;
+}
+nav {
+    grid-area: nav;
     height: 30px;
     background-color: blue;
+    padding-top: 10px;
 }
-
-.nav-bar ul li {
-    margin: 0 auto 0 auto;
-    display: inline;
-    float: left;
-}
-
-
-.nav-bar ul li a {
-    margin: 0 auto 0 auto;
-    padding: 0 10px;
-    line-height: 25px;
-    color: black;
-    display: block;
-}
-
-.main {
-    margin: 10px 300px auto 300px;
+nav menu {
+    list-style: none;
     display: flex;
-    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+nav menu li a {
+    color: black;
+    text-decoration: none;
+    text-align: center;
 }
 
-.content {
-    display: block;
-    margin-right: 10px;
+/* --- Main Area --- */
+main {
+    grid-area: main;
     padding: 15px 25px;
     background-color: red;
-    width: 1000px;
 }
 
-.boxes-overall {
+/* --- Aside --- */
+aside {
+    grid-area: aside;
     display: flex;
     flex-direction: column;
+    gap: 10px;
+}
+.box {
+    background-color: blue;
+    padding: 15px 25px;
+}
+aside ul {
+    list-style: none;
+}
+aside ul li a {
+    text-decoration: none;
+    color: white;
 }
 
-.boxes {
-    background-color: blue;
-    margin-bottom: 10px;
-    width: 310px;
+/* --- Footer --- */
+footer {
+    grid-area: footer;
+    background-color: red;
     padding: 15px 25px;
 }
